@@ -1,0 +1,50 @@
+Welcome to the PowerBI-Visuals-AppSource wiki!
+
+Have questions regarding this repository? Contact DataChant [here](https://forms.office.com/r/xZMuiaSdYh?origin=lprLink).
+
+# FAQ
+## General questions
+
+Q: What is the source of the files in this repository?
+
+> A: The single source of truth for all of the Power BI Custom Visuals in this repository is [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals). All the files in this repository are periodically imported using a Microsoft public API (available for partners).
+
+Q: Are the custom visuals here up to date?
+
+> A: No. We will periodically refresh this repository. To get the latest list, please download the individual custom visuals in [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals), or [contact us](https://forms.office.com/r/xZMuiaSdYh?origin=lprLink), if you are looking for to automate this process and get bulk downloads of all custom visuals.
+
+## Questions by Power BI developers
+### I am a Power BI developer with a Power BI Pro license -
+
+Q: What are the benefits of downloading the PBIVIZ files from this repository and not from Power BI Desktop or Microsoft AppSource?
+
+> A: There are no benefits. We recommend that you use Microsoft Power BI Desktop or AppSource to download the Power BI visuals. If you choose to use the files from this repository in Power BI reports, please make sure you follow Microsoft [terms of use](https://learn.microsoft.com/en-us/legal/marketplace/marketplace-terms) and the ones shared by the publisher.
+
+Q: How can I learn more about custom visuals that I found in this repository? 
+
+> A: You can learn more about all the custom visuals on AppSource and contact the publishers. For a broader analysis of all custom visuals, you can install our Custom Visuals Exploration Tool [here](https://appsource.microsoft.com/en-us/product/power-bi/datachant-5311696.powerbi_customvisuals?tab=Overview). Learn more about it [here](https://datachant.com/custom-visuals-app/).
+
+![](https://i0.wp.com/datachant.com/wp-content/uploads/2023/09/image-8.png?resize=1536%2C891&ssl=1)
+
+### I am a Power BI developer without a Power BI account -
+
+Q: I cannot download custom visuals in AppSource without logging-in to a Microsoft account, can I use the PBIVIZ files in this repository to develop Power BI reports with custom visuals in Power BI Desktop?
+
+> A: We recommend that you consult with your IT, before you use the files in this repository. Make sure you follow the terms of use in Power BI Desktop and agree to the license in this repository.
+
+## Questions by publishers
+### I am a publisher of a custom visual that is available on Microsoft AppSource -
+
+Q: Can I join as a contributor to share updates regarding my custom visuals?
+
+> A: Yes. Contact us using the form above.
+
+Q: Can I move my custom visuals from this repository?
+
+> A: Yes. Contact us using the form above.
+
+### I am a publisher of a custom visual that is not available on Microsoft AppSource -
+
+Q: Can I publish my custom visuals in this repository?
+>A: Not at this stage. Only published custom visuals are shared in this repository for the benefit of the Power BI Community.
+

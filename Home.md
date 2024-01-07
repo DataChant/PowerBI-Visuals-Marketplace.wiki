@@ -35,7 +35,7 @@ Q: I cannot download custom visuals in AppSource without logging-in to a Microso
 ## Questions by Power BI administrators
 Q: I am setting up Power BI Organizational Visuals. What are the benefits of using this repository?
 
-> A: While you can import custom visuals directly from AppSource to define your Organizational Visuals, you can use this repository if you need to have control of the versions you allow your users to use and if you need to audit the custom visuals or run a bulk analysis of the visuals (e.g. security scan of all files) before you share the custom visuals in your organization. You can learn more about Organizational Visuals [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-faq#organizational-visuals).
+> A: While you can import custom visuals directly from AppSource to define your Organizational Visuals, you can use this repository if you need to control the versions your users can use. In addition, this repository can help you audit a bulk of custom visuals (e.g. using a security scan of all the files) before you share them in your organization. You can learn more about Organizational Visuals [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-faq#organizational-visuals).
 
 ## Questions by publishers
 ### I am a publisher of a custom visual that is available on Microsoft AppSource -

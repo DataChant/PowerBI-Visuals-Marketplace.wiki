@@ -9,18 +9,19 @@ A full list of all the custom visuals in this repository, the publishers, legal 
 
 Q: What is the source of the files in this repository?
 
-> A: The single source of truth for all of the Power BI Custom Visuals in this repository is [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals). All the files in this repository are periodically imported using a Microsoft public API (available for partners).
+> A: The single source of truth for all of the Power BI Custom Visuals in this repository is [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals). All the files in this repository are periodically imported using a Microsoft public API (which is available to Microsoft partner).
 
 Q: Are the custom visuals here up to date?
 
-> A: No. We will periodically refresh this repository. To get the latest list, please download the individual custom visuals in [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals), or [contact us](https://forms.office.com/r/xZMuiaSdYh?origin=lprLink), if you are looking for to automate this process and get bulk downloads of all custom visuals.
+> A: We periodically refresh this repository, and share the difference between the previous refresh. To ensure you get a latest visual, please download it in [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals), or [contact us](https://forms.office.com/r/xZMuiaSdYh?origin=lprLink), to have your own automated bulk export of all custom visuals from AppSource.
 
 ## Questions by Power BI developers
 ### I am a Power BI developer with a Power BI Pro license -
 
 Q: What are the benefits of downloading the PBIVIZ files from this repository and not from Power BI Desktop or Microsoft AppSource?
 
-> A: There are no benefits. We recommend that you use Microsoft Power BI Desktop or AppSource to download the Power BI visuals. If you choose to use the files from this repository in Power BI reports, please make sure you follow Microsoft [terms of use](https://learn.microsoft.com/en-us/legal/marketplace/marketplace-terms) and the ones shared by the publisher.
+> A: To get latest version of a custom visual, we recommend that you download the visual directly from Microsoft. However, if you cannot access the visuals;
+, need to get an older version or a visual that no longer available in AppSource, you may find it in this repository. Note: If you choose to use the files from this repository in your Power BI reports, please make sure you follow Microsoft [terms of use](https://learn.microsoft.com/en-us/legal/marketplace/marketplace-terms) and the ones shared by the publisher.
 
 Q: How can I learn more about custom visuals that I found in this repository? 
 

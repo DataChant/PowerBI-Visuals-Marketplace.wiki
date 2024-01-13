@@ -20,8 +20,14 @@ Q: Are the custom visuals here up to date?
 
 Q: What are the benefits of downloading the PBIVIZ files from this repository and not from Power BI Desktop or Microsoft AppSource?
 
-> A: To get latest version of a custom visual, we recommend that you download the visual directly from Microsoft. However, if you cannot access the visuals;
-, need to get an older version or a visual that no longer available in AppSource, you may find it in this repository. Note: If you choose to use the files from this repository in your Power BI reports, please make sure you follow Microsoft [terms of use](https://learn.microsoft.com/en-us/legal/marketplace/marketplace-terms) and the ones shared by the publisher.
+> A: To get a latest version of a custom visual, we recommend that you download the visual directly from Microsoft. However, if you cannot access the visuals, need to get an older version or a visual that no longer available in AppSource, you may find it in this repository. Note: If you choose to use the files from this repository in your Power BI reports, please make sure you follow Microsoft [terms of use](https://learn.microsoft.com/en-us/legal/marketplace/marketplace-terms) and the ones shared by the publisher.
+
+Q: Can I find in this repository  older pbiviz file that are no longer available by Microsoft?
+
+> A: Yes. If these Power BI visuals were available on Microsoft AppSource since January, 2024 or later, we will keep them in this repository. You will find all versions of the visuals since January, 2024 under **PBIVIZ with versions** subfolder that is under **All Visuals**,**Certified**, and **Uncertified** folders. In addition, if the visuals are no longer on AppSource, you will find their last version under the **Unlisted/PBIVIZ** [subfolder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Unlisted/PBIVIZ).
+
+Q: What is the difference between the visual files in **PBIVIZ** and the ones in **PBIVIZ with versions** subfolder?
+> A: The same visual can exist in both subfolders. However, in PBIVIZ subfolder, we store the latest version of each visual in a user-friendly filename. In PBIVIZ with versions, each visual may have multiple files with the versions in the filename suffix.
 
 Q: How can I learn more about custom visuals that I found in this repository? 
 

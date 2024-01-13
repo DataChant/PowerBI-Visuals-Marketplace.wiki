@@ -24,7 +24,7 @@ Q: What are the benefits of downloading the PBIVIZ files from this repository an
 
 Q: Can I find in this repository  older pbiviz file that are no longer available by Microsoft?
 
-> A: Yes. If these Power BI visuals were available on Microsoft AppSource since January, 2024 or later, we will keep them in this repository. You will find all versions of the visuals since January, 2024 under **PBIVIZ with versions** subfolder that is under **All Visuals**,**Certified**, and **Uncertified** folders. In addition, if the visuals are no longer on AppSource, you will find their last version under the **Unlisted/PBIVIZ** [subfolder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Unlisted/PBIVIZ).
+> A: Yes. You will find all versions of the visuals since January, 2024 under **PBIVIZ with versions** subfolder that is under **All Visuals**,**Certified**, and **Uncertified** folders. In addition, if the visuals are no longer on AppSource, you will find their last version under the **Unlisted/PBIVIZ** [subfolder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Unlisted/PBIVIZ).
 
 Q: What is the difference between the visual files in **PBIVIZ** and the ones in **PBIVIZ with versions** subfolder?
 > A: The same visual can exist in both subfolders. However, in PBIVIZ subfolder, we store the latest version of each visual in a user-friendly filename. In PBIVIZ with versions, each visual may have multiple files with the versions in the filename suffix.

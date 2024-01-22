@@ -1,8 +1,9 @@
 In the **Code** tab of this repository, you can find the following folders:
 
-* **All Visuals**: This folder includes all the Power BI custom visual files from Microsoft AppSource that were available at the date of the last export.
-* **Certified**: A subset of the folder above with certified Custom Visuals (Learn more about certified visuals [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-faq#certified-power-bi-visuals)).
-* **Uncertified**: A subset of the first folder with all uncertified custom visuals that are available in AppSource.
+* **All Visuals**: This folder includes all the Power BI custom visual files from Microsoft AppSource since the last export.
+* **Certified**: A subset of **All Visuals** folder with certified Custom Visuals (Learn more about certified visuals [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-faq#certified-power-bi-visuals)).
+* **Uncertified**: A subset of **All Visuals** folder with all uncertified custom visuals that are available in AppSource.
+* **Unlisted**: Power BI custom visuals that at some point were available on AppSource, but are no longer available. We recommend that you follow Microsoft's guidance if you use unlisted visuals.
 
 In **All Visuals** folder, you can find the following subfolders:
 * **Images**: If you are a Power BI administrator, you can import the thumbnails of the custom visuals from this folder into your Organizational Visuals on Power BI. Learn more [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-organization).
@@ -13,7 +14,6 @@ In **All Visuals** folder, you can find the following subfolders:
 
 * **PBIX**: This is where we store the Power BI report files that include a sample report with the relevant custom visual. It is used for learning purposes.
 
-In **Certified** and **Uncertified** folders you can find the **PBIVIZ** and **PBIX** subfolders (**Images** and **PBIVIZ with versions** subfolders are included only in **All Visuals** which is the superset of **Certified** and **Uncertified**.
 
 
 

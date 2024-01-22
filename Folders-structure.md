@@ -5,7 +5,7 @@ In the **Code** tab of this repository, you can find the following folders:
 * **Uncertified**: A subset of **All Visuals** folder with all uncertified custom visuals that are available in AppSource.
 * **Unlisted**: Power BI custom visuals that at some point were available on AppSource, but are no longer available. We recommend that you follow Microsoft's guidance if you use unlisted visuals.
 
-In **All Visuals** folder, you can find the following subfolders:
+In each of the folders above, you can find the following subfolders:
 * **Images**: If you are a Power BI administrator, you can import the thumbnails of the custom visuals from this folder into your Organizational Visuals on Power BI. Learn more [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-organization).
 
 * **PBIVIZ with versions**: This is where the pbiviz files are stored. These files include the custom visual version in the filename. You can import them into a Power BI report using Power BI Desktop or as a Power BI administrator, you can import the .pbiviz files into Power BI Organizational Visuals, so all your Power BI users will be able to access these visuals. Over time, you can find in this folder multiple versions of the same custom visual. We will append new versions to this subfolder.

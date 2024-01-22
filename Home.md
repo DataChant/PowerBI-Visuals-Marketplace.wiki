@@ -11,22 +11,22 @@ For a full list of all the custom visuals in this repository, their publishers, 
 
 Q: What is the source of the files in this repository?
 
-> A: The single source of truth for all of the Power BI Custom Visuals in this repository is [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals). All the files in this repository are periodically imported using a Microsoft public API (which is available to Microsoft partner).
+> A: The single source of truth for all of the Power BI Custom Visuals in this repository is [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals). All the files in this repository are periodically imported using a Microsoft public API (which is available to Microsoft partners).
 
 Q: Are the custom visuals here up to date?
 
-> A: We periodically refresh this repository, and share the difference between the previous refresh. To ensure you get a latest visual, please download it in [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals), or [contact us](https://forms.office.com/r/xZMuiaSdYh?origin=lprLink), to have your own automated bulk export of all custom visuals from AppSource.
+> A: We periodically refresh this repository, and share the difference between the previous refresh as [announcements](https://github.com/DataChant/PowerBI-Visuals-AppSource/discussions/categories/announcements) in the Discussions section. For a specific visual - to ensure you get the latest visual, you can download it from [Microsoft AppSource](https://appsource.microsoft.com/en-us/marketplace/apps?product=power-bi-visuals) and compare the version with this repository. To have a bulk downloader automation with the current snapshot from AppSource (and not rely on this repository for periodical refreshes) you can download our Excel Macro-enabled file. Learn more about it (here)[https://datachant.com/2024/01/21/power-bi-custom-visuals-downloads/]. [Contact us](https://forms.office.com/r/xZMuiaSdYh?origin=lprLink) if you have any questions about the tool or need help in automating your exports of custom visuals from AppSource.
 
 ## Questions by Power BI developers
 ### I am a Power BI developer with a Power BI Pro license -
 
 Q: What are the benefits of downloading the PBIVIZ files from this repository and not from Power BI Desktop or Microsoft AppSource?
 
-> A: To get a latest version of a custom visual, we recommend that you download the visual directly from Microsoft. However, if you cannot access the visuals, need to get an older version or a visual that no longer available in AppSource, you may find it in this repository. Note: If you choose to use the files from this repository in your Power BI reports, please make sure you follow Microsoft [terms of use](https://learn.microsoft.com/en-us/legal/marketplace/marketplace-terms) and the ones shared by the publisher.
+> A: To get the latest version of a custom visual, we recommend that you download the visual directly from Microsoft. However, if you cannot access the visuals, need to get an older version or a visual that is no longer available in AppSource, you may find it in this repository. Note: If you choose to use the files from this repository in your Power BI reports, please make sure you follow Microsoft [terms of use](https://learn.microsoft.com/en-us/legal/marketplace/marketplace-terms) and the ones shared by the publisher.
 
-Q: Can I find in this repository  older pbiviz file that are no longer available by Microsoft?
+Q: Can I find in this repository older pbiviz files that are no longer available by Microsoft?
 
-> A: Yes. You will find all versions of the visuals since January, 2024 under **PBIVIZ with versions** subfolder that is under **All Visuals**,**Certified**, and **Uncertified** folders. In addition, if the visuals are no longer on AppSource, you will find their last version under the **Unlisted/PBIVIZ** [subfolder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Unlisted/PBIVIZ).
+> A: Yes. You will find all versions of the visuals since January 2024 under **PBIVIZ with versions** subfolder that is under **All Visuals**,**Certified**, and **Uncertified** folders. In addition, if the visuals are no longer on AppSource, you will find their last version under the **Unlisted/PBIVIZ** [subfolder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Unlisted/PBIVIZ).
 
 Q: What is the difference between the visual files in **PBIVIZ** and the ones in **PBIVIZ with versions** subfolder?
 > A: The same visual can exist in both subfolders. However, in PBIVIZ subfolder, we store the latest version of each visual in a user-friendly filename. In PBIVIZ with versions, each visual may have multiple files with the versions in the filename suffix.
@@ -39,9 +39,9 @@ Q: How can I learn more about custom visuals that I found in this repository?
 
 ### I am a Power BI developer without a Power BI account -
 
-Q: I cannot download custom visuals in AppSource without logging-in to a Microsoft account, can I use the PBIVIZ files in this repository to develop Power BI reports with custom visuals in Power BI Desktop?
+Q: I cannot download custom visuals in AppSource without logging in to a Microsoft account, can I use the PBIVIZ files in this repository to develop Power BI reports with custom visuals in Power BI Desktop?
 
-> A: We recommend that you consult with your IT, before you use the files in this repository. Make sure you follow the terms of use in Power BI Desktop and agree to the license in this repository.
+> A: We recommend that you consult with your IT team before you use the files in this repository. Make sure you follow the terms of use in Power BI Desktop and agree to the license in this repository.
 
 ## Questions by Power BI administrators
 Q: I am setting up Power BI Organizational Visuals. What are the benefits of using this repository?

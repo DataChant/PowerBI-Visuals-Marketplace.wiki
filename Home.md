@@ -4,7 +4,7 @@ This is a repository of Power BI custom visuals that are periodically exported f
 
 Have questions regarding this repository? Contact DataChant [here](https://forms.office.com/r/xZMuiaSdYh?origin=lprLink).
 
-A full list of all the custom visuals in this repository, the publishers, legal terms, privacy agreements, support links and more is available [here](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/Visuals%20Summary.md).
+For a full list of all the custom visuals in this repository, their publishers, legal terms, privacy agreements, support links and more go [here](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/Visuals%20Summary.md).
 
 # FAQ
 ## General questions

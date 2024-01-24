@@ -26,10 +26,13 @@ Q: What are the benefits of downloading the PBIVIZ files from this repository an
 
 Q: Can I find in this repository older pbiviz files that are no longer available by Microsoft?
 
-> A: Yes. You will find all versions of the visuals since January 2024 under **PBIVIZ with versions** subfolder that is under **All Visuals**,**Certified**, and **Uncertified** folders. In addition, if the visuals are no longer on AppSource, you will find their last version under the **Unlisted/PBIVIZ** [subfolder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Unlisted/PBIVIZ).
+> A: Yes. You will find all versions of the visuals since January 2024 under **PBIVIZ with versions** subfolder that is under **All Visuals**,**Certified**, and **Uncertified** folders. In addition, if the visuals are no longer on AppSource, you will find their last version under the **Unlisted** [folder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Unlisted).
 
 Q: What is the difference between the visual files in **PBIVIZ** and the ones in **PBIVIZ with versions** subfolder?
-> A: The same visual can exist in both subfolders. However, in PBIVIZ subfolder, we store the latest version of each visual in a user-friendly filename. In PBIVIZ with versions, each visual may have multiple files with the versions in the filename suffix.
+> A: The same visuals exist in both subfolders. However, in PBIVIZ subfolder, we store the latest version of each visual in a user-friendly filename. In PBIVIZ with versions, each visual may have multiple files with the versions in the filename suffix.
+
+Q: What is the difference between **PBIVIZ** and **PBIVIZ with guid** subfolders?
+> A: The same visuals exist in both subfolders but with different filenames. In PBIVIZ subfolder, we store the visuals in user-friendly filenames. In PBIVIZ with guid, we store the visuals with their official visual GUIDs as they are found in Power BI reports and extracted project files. The GUIDs will help you match visuals in your reports with the ones in this repository.
 
 Q: How can I learn more about custom visuals that I found in this repository? 
 

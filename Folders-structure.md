@@ -4,6 +4,12 @@ In the **Code** tab of this repository, you can find the following folders:
 * **Certified**: A subset of **All Visuals** folder with certified Custom Visuals (Learn more about certified visuals [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-faq#certified-power-bi-visuals)).
 * **Uncertified**: A subset of **All Visuals** folder with all uncertified custom visuals that are available in AppSource.
 * **Unlisted**: Power BI custom visuals that at some point were available on AppSource, but are no longer available. We recommend that you follow Microsoft's guidance if you use unlisted visuals.
+* **Extracted**: This folder is for Power BI Admins and Security analysts to scan the content that was extracted from .pbiviz files and approve them for use in their organization. The extracted content of each visual is located in a sub folder that is named by the visual GUID and version number. Each visual's sub folder include:
+>* cleaned.json: This is the primary json file of the custom visual. It stores the custom visual's properties. We removed the Javascript and CSS content from the json to allow you to easily read the content in a Json reader. 
+>* internal.js: This is the primary JS file of the custom visual, and can be your primary focus to scan for vulnerabilities.
+>* package.json: This is the original package.json found in the .pbviz file. It contains meta-data on the visual.
+>* visual.css: This is the CSS file that was embedded in the original json. 
+>* externalJS.txt (Optional): This is a list of the external JS files that are used by the visual. You can find a reference to them in the internal.js code.
 
 In each of the folders above, you can find the following subfolders:
 * **Images**: If you are a Power BI administrator, you can import the thumbnails of the custom visuals from this folder into your Organizational Visuals on Power BI. Learn more [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-organization).

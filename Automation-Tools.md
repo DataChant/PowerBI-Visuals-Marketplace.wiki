@@ -5,7 +5,7 @@ The repository includes **Automation tools** [folder](https://github.com/DataCha
 ## Power BI Custom Visuals Downloads.xlsm - Learn more about it [here](https://datachant.com/2024/01/21/power-bi-custom-visuals-downloads/). 
 ## downloadContent.py
 
-The [downloadContent.py](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/Automation%20tools/downloadContent.py) Python script uses the Visual Summary CSV file to download new versions of visuals that are not located in the repo. Then, it downloads their sample reports and thumbnails, and moves visuals to their corresponding folders based on their new status:
+The [DownloadVisuals.py](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/Automation%20tools/DownloadVisuals.py) Python script uses the Visual Summary CSV file to download new versions of visuals that are not located in the repo. Then, it downloads their sample reports and thumbnails, and moves visuals to their corresponding folders based on their new status:
 
 - Newly-certified visuals move to the [certified folder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Certified).
 - Previously-certified visuals that are no longer certified move to the [Uncertified folder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Uncertified).
@@ -17,9 +17,9 @@ The [downloadContent.py](https://github.com/DataChant/PowerBI-Visuals-AppSource/
 2. If this is not your first time using the repo in VS Code, make sure you pull the latest changes  
 3. In VS Code, open `downloadContent.py` and run it  
 
-## SummarizeChangesCustomVisuals.py
+## SummarizeDiff.py
 
-The [SummarizeChangesCustomVisuals.py](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/Automation%20tools/SummarizeChangesCustomVisuals.py) script compares two snapshots of the custom visuals on AppSource and generates a summary of the changes between the two snapshots. The output is stored in the root folder as `visual_summary_diff.md` (see example [here](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/visual_summary_diff.md)).
+The [SummarizeDiff.py](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/Automation%20tools/SummarizeDiff.py) script compares two snapshots of the custom visuals on AppSource and generates a summary of the changes between the two snapshots. The output is stored in the root folder as `visual_summary_diff.md` (see example [here](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/visual_summary_diff.md)).
 
 ![Visual summary diff example](https://datachant.com/wp-content/uploads/2025/07/image-15.png)
 

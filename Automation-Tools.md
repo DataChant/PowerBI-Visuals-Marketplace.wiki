@@ -3,7 +3,7 @@
 
 The repository includes **Automation tools** [folder](https://github.com/DataChant/PowerBI-Visuals-AppSource/tree/main/Automation%20tools) where you can find automations that can help you govern Power BI Custom Visuals.
 ## Power BI Custom Visuals Downloads.xlsm - Learn more about it [here](https://datachant.com/2024/01/21/power-bi-custom-visuals-downloads/). 
-## downloadContent.py
+## DownloadVisuals.py
 
 The [DownloadVisuals.py](https://github.com/DataChant/PowerBI-Visuals-AppSource/blob/main/Automation%20tools/DownloadVisuals.py) Python script uses the Visual Summary CSV file to download new versions of visuals that are not located in the repo. Then, it downloads their sample reports and thumbnails, and moves visuals to their corresponding folders based on their new status:
 

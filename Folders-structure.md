@@ -1,9 +1,15 @@
 In the **Code** tab of this repository, you can find the following folders:
 
-* **All Visuals**: This folder includes all the Power BI custom visual files from Microsoft AppSource since the last export.
+* **All Visuals**: This folder includes all the Power BI custom visual files that were available on Microsoft AppSource at any point of time since Jan 2024. Visuals that were removed from AppSource can be found in this folder as well.
+
+* **All Listed**: This folder includes all the Power BI custom visual files that are available on Microsoft AppSource at the date we committed the files.
+
 * **Certified**: A subset of **All Visuals** folder with certified Custom Visuals (Learn more about certified visuals [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-faq#certified-power-bi-visuals)).
+
 * **Uncertified**: A subset of **All Visuals** folder with all uncertified custom visuals that are available in AppSource.
+
 * **Unlisted**: Power BI custom visuals that at some point were available on AppSource, but are no longer available. We recommend that you follow Microsoft's guidance if you use unlisted visuals.
+
 * **Extracted**: This folder is for Power BI Admins and Security analysts to scan the content that was extracted from .pbiviz files and approve them for use in their organization. The extracted content of each visual is located in a sub folder that is named by the visual GUID and version number. Each visual's sub folder include:
 >* cleaned.json: This is the primary json file of the custom visual. It stores the custom visual's properties. We removed the Javascript and CSS content from the json to allow you to easily read the content in a Json reader. 
 >* internal.js: This is the primary JS file of the custom visual, and can be your primary focus to scan for vulnerabilities.

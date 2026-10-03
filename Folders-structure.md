@@ -30,6 +30,6 @@ In each of the folders above, you can find the following subfolders:
 
 The repository also holds two folders that contain no visuals:
 
-* **app**: The source of the [Custom Visuals Marketplace](https://datachant.github.io/PowerBI-Visuals-Marketplace/) website, which ranks and explores the visuals listed on Microsoft Marketplace. The website is built with [Rayfin](https://learn.microsoft.com/en-us/javascript/api/fabric-apps-sdk-javascript/rayfin-overview), and the folder's [README](https://github.com/DataChant/PowerBI-Visuals-Marketplace/tree/main/app#readme) explains how to run it on a computer and how to publish a copy as a Fabric app.
+* **app**: The source of the [Custom Visuals Marketplace](https://datachant.github.io/PowerBI-Visuals-Marketplace/) website, which ranks and explores the visuals listed on Microsoft Marketplace. The website is built with [Rayfin](https://learn.microsoft.com/en-us/javascript/api/fabric-apps-sdk-javascript/rayfin-overview), and the [Running the website and publishing it as a Fabric app](https://github.com/DataChant/PowerBI-Visuals-Marketplace/wiki/Running-the-website-and-publishing-it-as-a-Fabric-app) page explains how to download only this folder, how to run the website on a computer and how to publish a copy as a Fabric app.
 
 * **Automation tools**: The scripts that refresh this repository every day. The [Automation Tools](https://github.com/DataChant/PowerBI-Visuals-Marketplace/wiki/Automation-Tools) page describes each of them.

@@ -6,7 +6,7 @@ This is a repository of Power BI custom visuals that are exported daily from Mic
 
 The **[Custom Visuals Marketplace](https://datachant.github.io/PowerBI-Visuals-Marketplace/)** website ranks every Power BI custom visual listed on Microsoft Marketplace by popularity, and replays day by day how the rankings changed. The website is rebuilt after every daily refresh, and nobody needs to sign in to use it. It is built with [Rayfin](https://learn.microsoft.com/en-us/javascript/api/fabric-apps-sdk-javascript/rayfin-overview), and its source is in the [app](https://github.com/DataChant/PowerBI-Visuals-Marketplace/tree/main/app) folder, which also explains how to publish a copy as a Fabric app.
 
-The pages of this wiki describe the [folders of this repository](https://github.com/DataChant/PowerBI-Visuals-Marketplace/wiki/Folders-structure) and its [automation tools](https://github.com/DataChant/PowerBI-Visuals-Marketplace/wiki/Automation-Tools).
+The pages of this wiki describe the [folders of this repository](https://github.com/DataChant/PowerBI-Visuals-Marketplace/wiki/Folders-structure), its [automation tools](https://github.com/DataChant/PowerBI-Visuals-Marketplace/wiki/Automation-Tools), and how to [run the website and publish it as a Fabric app](https://github.com/DataChant/PowerBI-Visuals-Marketplace/wiki/Running-the-website-and-publishing-it-as-a-Fabric-app).
 
 Have questions regarding this repository? Contact DataChant [here](https://forms.office.com/r/xZMuiaSdYh?origin=lprLink).
 

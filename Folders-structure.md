@@ -1,16 +1,16 @@
 In the **Code** tab of this repository, you can find the following folders:
 
-* **All Visuals**: This folder includes all the Power BI custom visual files that were available on Microsoft AppSource at any point of time since Jan 2024. Visuals that were removed from AppSource can be found in this folder as well.
+* **All Visuals**: This folder includes all the Power BI custom visual files that were available on Microsoft Marketplace at any point of time since Jan 2024. Visuals that were removed from Microsoft Marketplace can be found in this folder as well.
 
-* **All Listed**: This folder includes all the Power BI custom visual files that are available on Microsoft AppSource at the date we committed the files.
+* **All Listed**: This folder includes all the Power BI custom visual files that are available on Microsoft Marketplace on the date we committed the files.
 
 * **Certified**: A subset of **All Visuals** folder with certified Custom Visuals (Learn more about certified visuals [here](https://learn.microsoft.com/en-us/power-bi/developer/visuals/power-bi-custom-visuals-faq#certified-power-bi-visuals)).
 
-* **Uncertified**: A subset of **All Visuals** folder with all uncertified custom visuals that are available in AppSource.
+* **Uncertified**: A subset of **All Visuals** folder with all uncertified custom visuals that are available on Microsoft Marketplace.
 
-* **Unlisted**: Power BI custom visuals that at some point were available on AppSource, but are no longer available. We recommend that you follow Microsoft's guidance if you use unlisted visuals.
+* **Unlisted**: Power BI custom visuals that at some point were available on Microsoft Marketplace, but are no longer available. We recommend that you follow Microsoft's guidance if you use unlisted visuals.
 
-* **Extracted**: This folder is for Power BI Admins and Security analysts to scan the content that was extracted from .pbiviz files and approve them for use in their organization. The extracted content of each visual is located in a sub folder that is named by the visual GUID and version number. Each visual's sub folder include:
+* **Extracted**: This folder is for Power BI Admins and Security analysts to scan the content that was extracted from .pbiviz files and approve them for use in their organization. The extracted content of each visual is located in a sub folder that is named by the visual GUID and version number. Each visual's sub folder includes:
 >* cleaned.json: This is the primary json file of the custom visual. It stores the custom visual's properties. We removed the Javascript and CSS content from the json to allow you to easily read the content in a Json reader. 
 >* internal.js: This is the primary JS file of the custom visual, and can be your primary focus to scan for vulnerabilities.
 >* package.json: This is the original package.json found in the .pbviz file. It contains meta-data on the visual.
@@ -27,3 +27,9 @@ In each of the folders above, you can find the following subfolders:
 * **PBIVIZ with guid**: Each visual file under **PBIVIZ** is available in this subfolder with the visual GUID as the filename. The visual GUID is the official unique identifier that Microsoft use for custom visuals. You can use the GUID to match between visuals in your reports and the files in this repository. The Visual GUID of each visual is included in the Visuals Summary.csv and .md files under the root folder of this repo.
 
 * **PBIX**: This is where we store the Power BI report files that include a sample report with the relevant custom visual. It is used for learning purposes.
+
+The repository also holds two folders that contain no visuals:
+
+* **app**: The source of the [Custom Visuals Marketplace](https://datachant.github.io/PowerBI-Visuals-Marketplace/) website, which ranks and explores the visuals listed on Microsoft Marketplace. The website is built with [Rayfin](https://learn.microsoft.com/en-us/javascript/api/fabric-apps-sdk-javascript/rayfin-overview), and the folder's [README](https://github.com/DataChant/PowerBI-Visuals-Marketplace/tree/main/app#readme) explains how to run it on a computer and how to publish a copy as a Fabric app.
+
+* **Automation tools**: The scripts that refresh this repository every day. The [Automation Tools](https://github.com/DataChant/PowerBI-Visuals-Marketplace/wiki/Automation-Tools) page describes each of them.
